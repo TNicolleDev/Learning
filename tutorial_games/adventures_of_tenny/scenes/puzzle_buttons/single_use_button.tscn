@@ -1,0 +1,36 @@
+[gd_scene load_steps=6 format=3 uid="uid://ep6yen0hyb1j"]
+
+[ext_resource type="PackedScene" uid="uid://dfxcptxe4lbn2" path="res://tutorial_games/adventures_of_tenny/scenes/puzzle_buttons/puzzle_button.tscn" id="1_8hvjx"]
+[ext_resource type="Texture2D" uid="uid://2nfchh8ixjvj" path="res://tutorial_games/adventures_of_tenny/assets/Backgrounds/Tilesets/TilesetDungeon.png" id="2_kvl3x"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sr8d7"]
+atlas = ExtResource("2_kvl3x")
+region = Rect2(48, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cxttg"]
+atlas = ExtResource("2_kvl3x")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kr8i0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sr8d7")
+}],
+"loop": true,
+"name": &"pressed",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cxttg")
+}],
+"loop": true,
+"name": &"unpressed",
+"speed": 5.0
+}]
+
+[node name="SingleUseButton" instance=ExtResource("1_8hvjx")]
+
+[node name="AnimatedSprite2D" parent="." index="1"]
+sprite_frames = SubResource("SpriteFrames_kr8i0")

@@ -1,0 +1,910 @@
+[gd_scene load_steps=27 format=4 uid="uid://mh15m5v1r1tj"]
+
+[ext_resource type="Texture2D" uid="uid://c35mcduidukv5" path="res://tutorial_games/adventures_of_tenny/assets/Backgrounds/Tilesets/TilesetFloor.png" id="1_1k16q"]
+[ext_resource type="PackedScene" uid="uid://66k6w6apfivj" path="res://tutorial_games/adventures_of_tenny/scenes/player/at_player.tscn" id="1_ecmbe"]
+[ext_resource type="Texture2D" uid="uid://ctscoxiu1nnbj" path="res://tutorial_games/adventures_of_tenny/assets/Backgrounds/Tilesets/TilesetNature.png" id="2_cn0vs"]
+[ext_resource type="PackedScene" uid="uid://ep6yen0hyb1j" path="res://tutorial_games/adventures_of_tenny/scenes/puzzle_buttons/single_use_button.tscn" id="3_6diwk"]
+[ext_resource type="Texture2D" uid="uid://ccvlsewbupkyd" path="res://tutorial_games/adventures_of_tenny/assets/Backgrounds/Tilesets/TilesetReliefDetail.png" id="3_373ky"]
+[ext_resource type="PackedScene" uid="uid://c80ygtw7hbod" path="res://tutorial_games/adventures_of_tenny/scenes/locked_door/locked_door.tscn" id="4_2nfq3"]
+[ext_resource type="PackedScene" uid="uid://b81rgsvepkwbp" path="res://tutorial_games/adventures_of_tenny/scenes/scene_entrance/scene_entrace.tscn" id="5_373ky"]
+[ext_resource type="PackedScene" uid="uid://cccfxb6br8wjx" path="res://tutorial_games/adventures_of_tenny/scenes/blocks/ice_block.tscn" id="5_dogje"]
+[ext_resource type="PackedScene" uid="uid://d12g4a2k8exb6" path="res://tutorial_games/adventures_of_tenny/scenes/blocks/granite_block.tscn" id="6_qynfy"]
+[ext_resource type="PackedScene" uid="uid://dfxcptxe4lbn2" path="res://tutorial_games/adventures_of_tenny/scenes/puzzle_buttons/puzzle_button.tscn" id="7_gvha3"]
+[ext_resource type="PackedScene" uid="uid://deut0eq1mr6lu" path="res://tutorial_games/adventures_of_tenny/scenes/npcs/npc.tscn" id="11_m2y3u"]
+[ext_resource type="Texture2D" uid="uid://ctuu4ld0fi2w" path="res://tutorial_games/adventures_of_tenny/assets/Actor/Characters/NinjaGreen/SpriteSheet.png" id="12_qht1g"]
+[ext_resource type="Texture2D" uid="uid://di7i71vijf0tt" path="res://tutorial_games/adventures_of_tenny/assets/Actor/Characters/NinjaGreen/Faceset.png" id="13_4e63v"]
+[ext_resource type="Texture2D" uid="uid://clxjaf6lbslf7" path="res://tutorial_games/adventures_of_tenny/assets/Actor/Characters/NinjaRed2/SpriteSheet.png" id="14_mt58y"]
+[ext_resource type="Texture2D" uid="uid://6qa6nyjadpud" path="res://tutorial_games/adventures_of_tenny/assets/Actor/Characters/NinjaRed2/Faceset.png" id="15_o0lv1"]
+[ext_resource type="PackedScene" uid="uid://b5r5ji0gstpkw" path="res://tutorial_games/adventures_of_tenny/scenes/switches/switch.tscn" id="16_4e63v"]
+[ext_resource type="PackedScene" uid="uid://bkfns8glpx5y4" path="res://tutorial_games/adventures_of_tenny/scenes/treasure_chests/treasure_chest.tscn" id="17_mt58y"]
+[ext_resource type="AudioStream" uid="uid://bsxqssua2polr" path="res://tutorial_games/adventures_of_tenny/assets/Musics/20 - Good Time.ogg" id="18_o0lv1"]
+[ext_resource type="PackedScene" uid="uid://ogvboxep0ggm" path="res://tutorial_games/adventures_of_tenny/scenes/monsters/slimes/slime.tscn" id="19_3tsu1"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cn0vs"]
+texture = ExtResource("1_1k16q")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+11:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+16:0/0 = 0
+17:0/0 = 0
+18:0/0 = 0
+19:0/0 = 0
+20:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+11:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+16:1/0 = 0
+17:1/0 = 0
+18:1/0 = 0
+19:1/0 = 0
+20:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+12:2/0 = 0
+13:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+16:2/0 = 0
+17:2/0 = 0
+18:2/0 = 0
+19:2/0 = 0
+20:2/0 = 0
+21:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+14:3/0 = 0
+15:3/0 = 0
+16:3/0 = 0
+17:3/0 = 0
+18:3/0 = 0
+19:3/0 = 0
+20:3/0 = 0
+21:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+11:4/0 = 0
+12:4/0 = 0
+15:4/0 = 0
+16:4/0 = 0
+17:4/0 = 0
+18:4/0 = 0
+19:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+13:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+11:6/0 = 0
+12:6/0 = 0
+13:6/0 = 0
+14:6/0 = 0
+15:6/0 = 0
+16:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+11:7/0 = 0
+11:7/0/terrain_set = 0
+11:7/0/terrain = 0
+11:7/0/terrains_peering_bit/right_side = 0
+11:7/0/terrains_peering_bit/bottom_right_corner = 0
+11:7/0/terrains_peering_bit/bottom_side = 0
+12:7/0 = 0
+12:7/0/terrain_set = 0
+12:7/0/terrain = 0
+12:7/0/terrains_peering_bit/right_side = 0
+12:7/0/terrains_peering_bit/bottom_right_corner = 0
+12:7/0/terrains_peering_bit/bottom_side = 0
+12:7/0/terrains_peering_bit/bottom_left_corner = 0
+12:7/0/terrains_peering_bit/left_side = 0
+13:7/0 = 0
+13:7/0/terrain_set = 0
+13:7/0/terrain = 0
+13:7/0/terrains_peering_bit/bottom_side = 0
+13:7/0/terrains_peering_bit/bottom_left_corner = 0
+13:7/0/terrains_peering_bit/left_side = 0
+14:7/0 = 0
+14:7/0/terrain_set = 0
+14:7/0/terrain = 0
+14:7/0/terrains_peering_bit/bottom_side = 0
+15:7/0 = 0
+15:7/0/terrain_set = 0
+15:7/0/terrain = 0
+15:7/0/terrains_peering_bit/right_side = 0
+15:7/0/terrains_peering_bit/bottom_side = 0
+16:7/0 = 0
+16:7/0/terrain_set = 0
+16:7/0/terrain = 0
+16:7/0/terrains_peering_bit/right_side = 0
+16:7/0/terrains_peering_bit/bottom_side = 0
+16:7/0/terrains_peering_bit/bottom_left_corner = 0
+16:7/0/terrains_peering_bit/left_side = 0
+17:7/0 = 0
+17:7/0/terrain_set = 0
+17:7/0/terrain = 0
+17:7/0/terrains_peering_bit/right_side = 0
+17:7/0/terrains_peering_bit/bottom_right_corner = 0
+17:7/0/terrains_peering_bit/bottom_side = 0
+17:7/0/terrains_peering_bit/left_side = 0
+18:7/0 = 0
+18:7/0/terrain_set = 0
+18:7/0/terrain = 0
+18:7/0/terrains_peering_bit/bottom_side = 0
+18:7/0/terrains_peering_bit/left_side = 0
+19:7/0 = 0
+19:7/0/terrain_set = 0
+19:7/0/terrain = 0
+19:7/0/terrains_peering_bit/right_side = 0
+19:7/0/terrains_peering_bit/bottom_side = 0
+19:7/0/terrains_peering_bit/left_side = 0
+20:7/0 = 0
+20:7/0/terrain_set = 0
+20:7/0/terrain = 0
+20:7/0/terrains_peering_bit/right_side = 0
+20:7/0/terrains_peering_bit/bottom_right_corner = 0
+20:7/0/terrains_peering_bit/bottom_side = 0
+20:7/0/terrains_peering_bit/left_side = 0
+20:7/0/terrains_peering_bit/top_left_corner = 0
+20:7/0/terrains_peering_bit/top_side = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+11:8/0 = 0
+11:8/0/terrain_set = 0
+11:8/0/terrain = 0
+11:8/0/terrains_peering_bit/right_side = 0
+11:8/0/terrains_peering_bit/bottom_right_corner = 0
+11:8/0/terrains_peering_bit/bottom_side = 0
+11:8/0/terrains_peering_bit/top_side = 0
+11:8/0/terrains_peering_bit/top_right_corner = 0
+12:8/0 = 0
+12:8/0/terrain_set = 0
+12:8/0/terrain = 0
+12:8/0/terrains_peering_bit/right_side = 0
+12:8/0/terrains_peering_bit/bottom_right_corner = 0
+12:8/0/terrains_peering_bit/bottom_side = 0
+12:8/0/terrains_peering_bit/bottom_left_corner = 0
+12:8/0/terrains_peering_bit/left_side = 0
+12:8/0/terrains_peering_bit/top_left_corner = 0
+12:8/0/terrains_peering_bit/top_side = 0
+12:8/0/terrains_peering_bit/top_right_corner = 0
+13:8/0 = 0
+13:8/0/terrain_set = 0
+13:8/0/terrain = 0
+13:8/0/terrains_peering_bit/bottom_side = 0
+13:8/0/terrains_peering_bit/bottom_left_corner = 0
+13:8/0/terrains_peering_bit/left_side = 0
+13:8/0/terrains_peering_bit/top_left_corner = 0
+13:8/0/terrains_peering_bit/top_side = 0
+14:8/0 = 0
+14:8/0/terrain_set = 0
+14:8/0/terrain = 0
+14:8/0/terrains_peering_bit/bottom_side = 0
+14:8/0/terrains_peering_bit/top_side = 0
+15:8/0 = 0
+15:8/0/terrain_set = 0
+15:8/0/terrain = 0
+15:8/0/terrains_peering_bit/right_side = 0
+15:8/0/terrains_peering_bit/bottom_side = 0
+15:8/0/terrains_peering_bit/top_side = 0
+15:8/0/terrains_peering_bit/top_right_corner = 0
+16:8/0 = 0
+16:8/0/terrain_set = 0
+16:8/0/terrain = 0
+16:8/0/terrains_peering_bit/right_side = 0
+16:8/0/terrains_peering_bit/bottom_side = 0
+16:8/0/terrains_peering_bit/bottom_left_corner = 0
+16:8/0/terrains_peering_bit/left_side = 0
+16:8/0/terrains_peering_bit/top_left_corner = 0
+16:8/0/terrains_peering_bit/top_side = 0
+16:8/0/terrains_peering_bit/top_right_corner = 0
+17:8/0 = 0
+17:8/0/terrain_set = 0
+17:8/0/terrain = 0
+17:8/0/terrains_peering_bit/right_side = 0
+17:8/0/terrains_peering_bit/bottom_right_corner = 0
+17:8/0/terrains_peering_bit/bottom_side = 0
+17:8/0/terrains_peering_bit/left_side = 0
+17:8/0/terrains_peering_bit/top_left_corner = 0
+17:8/0/terrains_peering_bit/top_side = 0
+17:8/0/terrains_peering_bit/top_right_corner = 0
+18:8/0 = 0
+18:8/0/terrain_set = 0
+18:8/0/terrain = 0
+18:8/0/terrains_peering_bit/bottom_side = 0
+18:8/0/terrains_peering_bit/left_side = 0
+18:8/0/terrains_peering_bit/top_left_corner = 0
+18:8/0/terrains_peering_bit/top_side = 0
+19:8/0 = 0
+19:8/0/terrain_set = 0
+19:8/0/terrain = 0
+19:8/0/terrains_peering_bit/right_side = 0
+19:8/0/terrains_peering_bit/bottom_side = 0
+19:8/0/terrains_peering_bit/left_side = 0
+19:8/0/terrains_peering_bit/top_left_corner = 0
+19:8/0/terrains_peering_bit/top_side = 0
+19:8/0/terrains_peering_bit/top_right_corner = 0
+20:8/0 = 0
+20:8/0/terrain_set = 0
+20:8/0/terrain = 0
+20:8/0/terrains_peering_bit/right_side = 0
+20:8/0/terrains_peering_bit/bottom_side = 0
+20:8/0/terrains_peering_bit/bottom_left_corner = 0
+20:8/0/terrains_peering_bit/left_side = 0
+20:8/0/terrains_peering_bit/top_side = 0
+20:8/0/terrains_peering_bit/top_right_corner = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+11:9/0 = 0
+11:9/0/terrain_set = 0
+11:9/0/terrain = 0
+11:9/0/terrains_peering_bit/right_side = 0
+11:9/0/terrains_peering_bit/top_side = 0
+11:9/0/terrains_peering_bit/top_right_corner = 0
+12:9/0 = 0
+12:9/0/terrain_set = 0
+12:9/0/terrain = 0
+12:9/0/terrains_peering_bit/right_side = 0
+12:9/0/terrains_peering_bit/left_side = 0
+12:9/0/terrains_peering_bit/top_left_corner = 0
+12:9/0/terrains_peering_bit/top_side = 0
+12:9/0/terrains_peering_bit/top_right_corner = 0
+13:9/0 = 0
+13:9/0/terrain_set = 0
+13:9/0/terrain = 0
+13:9/0/terrains_peering_bit/left_side = 0
+13:9/0/terrains_peering_bit/top_left_corner = 0
+13:9/0/terrains_peering_bit/top_side = 0
+14:9/0 = 0
+14:9/0/terrain_set = 0
+14:9/0/terrain = 0
+14:9/0/terrains_peering_bit/top_side = 0
+15:9/0 = 0
+15:9/0/terrain_set = 0
+15:9/0/terrain = 0
+15:9/0/terrains_peering_bit/right_side = 0
+15:9/0/terrains_peering_bit/bottom_right_corner = 0
+15:9/0/terrains_peering_bit/bottom_side = 0
+15:9/0/terrains_peering_bit/top_side = 0
+16:9/0 = 0
+16:9/0/terrain_set = 0
+16:9/0/terrain = 0
+16:9/0/terrains_peering_bit/right_side = 0
+16:9/0/terrains_peering_bit/bottom_right_corner = 0
+16:9/0/terrains_peering_bit/bottom_side = 0
+16:9/0/terrains_peering_bit/bottom_left_corner = 0
+16:9/0/terrains_peering_bit/left_side = 0
+16:9/0/terrains_peering_bit/top_left_corner = 0
+16:9/0/terrains_peering_bit/top_side = 0
+17:9/0 = 0
+17:9/0/terrain_set = 0
+17:9/0/terrain = 0
+17:9/0/terrains_peering_bit/right_side = 0
+17:9/0/terrains_peering_bit/bottom_right_corner = 0
+17:9/0/terrains_peering_bit/bottom_side = 0
+17:9/0/terrains_peering_bit/bottom_left_corner = 0
+17:9/0/terrains_peering_bit/left_side = 0
+17:9/0/terrains_peering_bit/top_side = 0
+17:9/0/terrains_peering_bit/top_right_corner = 0
+18:9/0 = 0
+18:9/0/terrain_set = 0
+18:9/0/terrain = 0
+18:9/0/terrains_peering_bit/bottom_side = 0
+18:9/0/terrains_peering_bit/bottom_left_corner = 0
+18:9/0/terrains_peering_bit/left_side = 0
+18:9/0/terrains_peering_bit/top_side = 0
+19:9/0 = 0
+19:9/0/terrain_set = 0
+19:9/0/terrain = 0
+19:9/0/terrains_peering_bit/right_side = 0
+19:9/0/terrains_peering_bit/bottom_right_corner = 0
+19:9/0/terrains_peering_bit/bottom_side = 0
+19:9/0/terrains_peering_bit/bottom_left_corner = 0
+19:9/0/terrains_peering_bit/left_side = 0
+19:9/0/terrains_peering_bit/top_side = 0
+20:9/0 = 0
+20:9/0/terrain_set = 0
+20:9/0/terrain = 0
+20:9/0/terrains_peering_bit/right_side = 0
+20:9/0/terrains_peering_bit/bottom_right_corner = 0
+20:9/0/terrains_peering_bit/bottom_side = 0
+20:9/0/terrains_peering_bit/left_side = 0
+20:9/0/terrains_peering_bit/top_side = 0
+21:9/0 = 0
+21:9/0/terrain_set = 0
+21:9/0/terrain = 0
+21:9/0/terrains_peering_bit/right_side = 0
+21:9/0/terrains_peering_bit/bottom_side = 0
+21:9/0/terrains_peering_bit/bottom_left_corner = 0
+21:9/0/terrains_peering_bit/left_side = 0
+21:9/0/terrains_peering_bit/top_side = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+5:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+9:10/0 = 0
+10:10/0 = 0
+11:10/0 = 0
+11:10/0/terrain_set = 0
+11:10/0/terrain = 0
+11:10/0/terrains_peering_bit/right_side = 0
+12:10/0 = 0
+12:10/0/terrain_set = 0
+12:10/0/terrain = 0
+12:10/0/terrains_peering_bit/right_side = 0
+12:10/0/terrains_peering_bit/left_side = 0
+13:10/0 = 0
+13:10/0/terrain_set = 0
+13:10/0/terrain = 0
+13:10/0/terrains_peering_bit/left_side = 0
+14:10/0 = 0
+14:10/0/terrain_set = 0
+14:10/0/terrain = 0
+15:10/0 = 0
+15:10/0/terrain_set = 0
+15:10/0/terrain = 0
+15:10/0/terrains_peering_bit/right_side = 0
+15:10/0/terrains_peering_bit/top_side = 0
+16:10/0 = 0
+16:10/0/terrain_set = 0
+16:10/0/terrain = 0
+16:10/0/terrains_peering_bit/right_side = 0
+16:10/0/terrains_peering_bit/left_side = 0
+16:10/0/terrains_peering_bit/top_left_corner = 0
+16:10/0/terrains_peering_bit/top_side = 0
+17:10/0 = 0
+17:10/0/terrain_set = 0
+17:10/0/terrain = 0
+17:10/0/terrains_peering_bit/right_side = 0
+17:10/0/terrains_peering_bit/left_side = 0
+17:10/0/terrains_peering_bit/top_side = 0
+17:10/0/terrains_peering_bit/top_right_corner = 0
+18:10/0 = 0
+18:10/0/terrain_set = 0
+18:10/0/terrain = 0
+18:10/0/terrains_peering_bit/left_side = 0
+18:10/0/terrains_peering_bit/top_side = 0
+19:10/0 = 0
+19:10/0/terrain_set = 0
+19:10/0/terrain = 0
+19:10/0/terrains_peering_bit/right_side = 0
+19:10/0/terrains_peering_bit/left_side = 0
+19:10/0/terrains_peering_bit/top_side = 0
+20:10/0 = 0
+20:10/0/terrain_set = 0
+20:10/0/terrain = 0
+20:10/0/terrains_peering_bit/right_side = 0
+20:10/0/terrains_peering_bit/bottom_side = 0
+20:10/0/terrains_peering_bit/left_side = 0
+20:10/0/terrains_peering_bit/top_side = 0
+20:10/0/terrains_peering_bit/top_right_corner = 0
+21:10/0 = 0
+21:10/0/terrain_set = 0
+21:10/0/terrain = 0
+21:10/0/terrains_peering_bit/right_side = 0
+21:10/0/terrains_peering_bit/bottom_side = 0
+21:10/0/terrains_peering_bit/left_side = 0
+21:10/0/terrains_peering_bit/top_left_corner = 0
+21:10/0/terrains_peering_bit/top_side = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+6:11/0 = 0
+7:11/0 = 0
+8:11/0 = 0
+11:11/0 = 0
+12:11/0 = 0
+14:11/0 = 0
+15:11/0 = 0
+15:11/0/terrain_set = 0
+15:11/0/terrain = 0
+15:11/0/terrains_peering_bit/right_side = 0
+15:11/0/terrains_peering_bit/bottom_side = 0
+15:11/0/terrains_peering_bit/top_side = 0
+16:11/0 = 0
+16:11/0/terrain_set = 0
+16:11/0/terrain = 0
+16:11/0/terrains_peering_bit/right_side = 0
+16:11/0/terrains_peering_bit/bottom_side = 0
+16:11/0/terrains_peering_bit/bottom_left_corner = 0
+16:11/0/terrains_peering_bit/left_side = 0
+16:11/0/terrains_peering_bit/top_left_corner = 0
+16:11/0/terrains_peering_bit/top_side = 0
+17:11/0 = 0
+17:11/0/terrain_set = 0
+17:11/0/terrain = 0
+17:11/0/terrains_peering_bit/right_side = 0
+17:11/0/terrains_peering_bit/bottom_right_corner = 0
+17:11/0/terrains_peering_bit/bottom_side = 0
+17:11/0/terrains_peering_bit/left_side = 0
+17:11/0/terrains_peering_bit/top_side = 0
+17:11/0/terrains_peering_bit/top_right_corner = 0
+18:11/0 = 0
+18:11/0/terrain_set = 0
+18:11/0/terrain = 0
+18:11/0/terrains_peering_bit/bottom_side = 0
+18:11/0/terrains_peering_bit/left_side = 0
+18:11/0/terrains_peering_bit/top_side = 0
+19:11/0 = 0
+19:11/0/terrain_set = 0
+19:11/0/terrain = 0
+19:11/0/terrains_peering_bit/right_side = 0
+19:11/0/terrains_peering_bit/bottom_side = 0
+19:11/0/terrains_peering_bit/left_side = 0
+19:11/0/terrains_peering_bit/top_side = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+4:12/0 = 0
+11:12/0 = 0
+11:12/0/probability = 10.0
+12:12/0 = 0
+13:12/0 = 0
+14:12/0 = 0
+15:12/0 = 0
+0:13/0 = 0
+1:13/0 = 0
+2:13/0 = 0
+3:13/0 = 0
+4:13/0 = 0
+5:13/0 = 0
+11:13/0 = 0
+12:13/0 = 0
+13:13/0 = 0
+14:13/0 = 0
+15:13/0 = 0
+16:13/0 = 0
+0:14/0 = 0
+1:14/0 = 0
+2:14/0 = 0
+3:14/0 = 0
+4:14/0 = 0
+5:14/0 = 0
+6:14/0 = 0
+7:14/0 = 0
+8:14/0 = 0
+9:14/0 = 0
+11:14/0 = 0
+12:14/0 = 0
+13:14/0 = 0
+14:14/0 = 0
+15:14/0 = 0
+16:14/0 = 0
+17:14/0 = 0
+18:14/0 = 0
+19:14/0 = 0
+20:14/0 = 0
+0:15/0 = 0
+1:15/0 = 0
+2:15/0 = 0
+3:15/0 = 0
+4:15/0 = 0
+5:15/0 = 0
+6:15/0 = 0
+7:15/0 = 0
+8:15/0 = 0
+9:15/0 = 0
+11:15/0 = 0
+12:15/0 = 0
+13:15/0 = 0
+14:15/0 = 0
+15:15/0 = 0
+16:15/0 = 0
+17:15/0 = 0
+18:15/0 = 0
+19:15/0 = 0
+20:15/0 = 0
+0:16/0 = 0
+1:16/0 = 0
+2:16/0 = 0
+3:16/0 = 0
+4:16/0 = 0
+5:16/0 = 0
+6:16/0 = 0
+7:16/0 = 0
+8:16/0 = 0
+9:16/0 = 0
+10:16/0 = 0
+11:16/0 = 0
+12:16/0 = 0
+13:16/0 = 0
+14:16/0 = 0
+15:16/0 = 0
+16:16/0 = 0
+17:16/0 = 0
+18:16/0 = 0
+19:16/0 = 0
+20:16/0 = 0
+21:16/0 = 0
+0:17/0 = 0
+1:17/0 = 0
+2:17/0 = 0
+3:17/0 = 0
+4:17/0 = 0
+5:17/0 = 0
+6:17/0 = 0
+7:17/0 = 0
+8:17/0 = 0
+9:17/0 = 0
+10:17/0 = 0
+11:17/0 = 0
+12:17/0 = 0
+13:17/0 = 0
+14:17/0 = 0
+15:17/0 = 0
+16:17/0 = 0
+17:17/0 = 0
+18:17/0 = 0
+19:17/0 = 0
+20:17/0 = 0
+21:17/0 = 0
+0:18/0 = 0
+1:18/0 = 0
+3:18/0 = 0
+4:18/0 = 0
+5:18/0 = 0
+6:18/0 = 0
+7:18/0 = 0
+8:18/0 = 0
+11:18/0 = 0
+12:18/0 = 0
+14:18/0 = 0
+15:18/0 = 0
+16:18/0 = 0
+17:18/0 = 0
+18:18/0 = 0
+19:18/0 = 0
+0:19/0 = 0
+1:19/0 = 0
+2:19/0 = 0
+3:19/0 = 0
+4:19/0 = 0
+11:19/0 = 0
+12:19/0 = 0
+13:19/0 = 0
+14:19/0 = 0
+15:19/0 = 0
+0:20/0 = 0
+1:20/0 = 0
+2:20/0 = 0
+3:20/0 = 0
+4:20/0 = 0
+5:20/0 = 0
+11:20/0 = 0
+12:20/0 = 0
+13:20/0 = 0
+14:20/0 = 0
+15:20/0 = 0
+16:20/0 = 0
+0:21/0 = 0
+1:21/0 = 0
+2:21/0 = 0
+3:21/0 = 0
+4:21/0 = 0
+5:21/0 = 0
+6:21/0 = 0
+7:21/0 = 0
+8:21/0 = 0
+9:21/0 = 0
+11:21/0 = 0
+12:21/0 = 0
+13:21/0 = 0
+14:21/0 = 0
+15:21/0 = 0
+16:21/0 = 0
+17:21/0 = 0
+18:21/0 = 0
+19:21/0 = 0
+20:21/0 = 0
+0:22/0 = 0
+1:22/0 = 0
+2:22/0 = 0
+3:22/0 = 0
+4:22/0 = 0
+5:22/0 = 0
+6:22/0 = 0
+7:22/0 = 0
+8:22/0 = 0
+9:22/0 = 0
+11:22/0 = 0
+12:22/0 = 0
+13:22/0 = 0
+14:22/0 = 0
+15:22/0 = 0
+16:22/0 = 0
+17:22/0 = 0
+18:22/0 = 0
+19:22/0 = 0
+20:22/0 = 0
+0:23/0 = 0
+1:23/0 = 0
+2:23/0 = 0
+3:23/0 = 0
+4:23/0 = 0
+5:23/0 = 0
+6:23/0 = 0
+7:23/0 = 0
+8:23/0 = 0
+9:23/0 = 0
+10:23/0 = 0
+11:23/0 = 0
+12:23/0 = 0
+13:23/0 = 0
+14:23/0 = 0
+15:23/0 = 0
+16:23/0 = 0
+17:23/0 = 0
+18:23/0 = 0
+19:23/0 = 0
+20:23/0 = 0
+21:23/0 = 0
+0:24/0 = 0
+1:24/0 = 0
+2:24/0 = 0
+4:24/0 = 0
+5:24/0 = 0
+6:24/0 = 0
+7:24/0 = 0
+8:24/0 = 0
+9:24/0 = 0
+10:24/0 = 0
+11:24/0 = 0
+12:24/0 = 0
+13:24/0 = 0
+15:24/0 = 0
+16:24/0 = 0
+17:24/0 = 0
+18:24/0 = 0
+19:24/0 = 0
+20:24/0 = 0
+21:24/0 = 0
+0:25/0 = 0
+4:25/0 = 0
+5:25/0 = 0
+6:25/0 = 0
+7:25/0 = 0
+8:25/0 = 0
+15:25/0 = 0
+16:25/0 = 0
+17:25/0 = 0
+18:25/0 = 0
+19:25/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_riyt4"]
+terrain_set_0/mode = 0
+terrain_set_0/terrain_0/name = "Forest"
+terrain_set_0/terrain_0/color = Color(0.882101, 0.0151752, 0.034897, 1)
+terrain_set_0/terrain_1/name = "ForestTest"
+terrain_set_0/terrain_1/color = Color(0, 0.493564, 0.573495, 1)
+sources/0 = SubResource("TileSetAtlasSource_cn0vs")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_riyt4"]
+texture = ExtResource("2_cn0vs")
+2:0/size_in_atlas = Vector2i(2, 2)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(0, 14)
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -8, 16, -8, 16, -4, -16, -4)
+0:2/size_in_atlas = Vector2i(4, 3)
+0:2/0 = 0
+0:2/0/texture_origin = Vector2i(0, 14)
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(32, -4, -32, -4, -32, 4, 32, 4)
+18:9/0 = 0
+18:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qynfy"]
+texture = ExtResource("3_373ky")
+0:7/size_in_atlas = Vector2i(3, 3)
+0:7/0 = 0
+0:7/0/texture_origin = Vector2i(0, 8)
+0:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 8, -24, 8, -24, -12, 24, -12, 24, 8, 8, 8, 8, -8, -8, -8)
+
+[sub_resource type="TileSet" id="TileSet_373ky"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_riyt4")
+sources/2 = SubResource("TileSetAtlasSource_qynfy")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3tsu1"]
+atlas = ExtResource("12_qht1g")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h5gcm"]
+atlas = ExtResource("14_mt58y")
+region = Rect2(0, 0, 16, 16)
+
+[node name="GameScene" type="Node2D"]
+
+[node name="GrassLayer" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAD1//j/AAANAAwAAAD1//n/AAALAAwAAAD1//r/AAALAAwAAAD1//v/AAALAAwAAAD1//z/AAALAAwAAAD1//3/AAALAAwAAAD1//7/AAALAAwAAAD1////AAALAAwAAAD1/wAAAAANAAwAAAD1/wEAAAAOAAwAAAD1/wIAAAAPAAwAAAD1/wMAAAAMAAwAAAD1/wQAAAALAAwAAAD1/wUAAAALAAwAAAD1/wYAAAANAAwAAAD2//j/AAALAAwAAAD2//n/AAAMAAwAAAD2//r/AAALAAwAAAD2//v/AAALAAwAAAD2//z/AAALAAwAAAD2//3/AAALAAwAAAD2//7/AAAOAAwAAAD2////AAALAAwAAAD2/wAAAAALAAwAAAD2/wEAAAALAAwAAAD2/wIAAAANAAwAAAD2/wMAAAAPAAwAAAD2/wQAAAALAAwAAAD2/wUAAAALAAwAAAD2/wYAAAALAAwAAAD3//j/AAAMAAwAAAD3//n/AAALAAwAAAD3//r/AAALAAwAAAD3//v/AAALAAwAAAD3//z/AAAPAAwAAAD3//3/AAALAAwAAAD3//7/AAALAAwAAAD3////AAALAAwAAAD3/wAAAAALAAwAAAD3/wEAAAALAAwAAAD3/wIAAAAOAAwAAAD3/wMAAAALAAwAAAD3/wQAAAAPAAwAAAD3/wUAAAALAAwAAAD3/wYAAAALAAwAAAD4//j/AAAPAAwAAAD4//n/AAALAAwAAAD4//r/AAANAAwAAAD4//v/AAAMAAwAAAD4//z/AAAPAAwAAAD4//3/AAALAAwAAAD4//7/AAALAAwAAAD4////AAALAAwAAAD4/wAAAAALAAwAAAD4/wEAAAALAAwAAAD4/wIAAAALAAwAAAD4/wMAAAAPAAwAAAD4/wQAAAALAAwAAAD4/wUAAAALAAwAAAD4/wYAAAALAAwAAAD5//j/AAALAAwAAAD5//n/AAALAAwAAAD5//r/AAALAAwAAAD5//v/AAANAAwAAAD5//z/AAAMAAwAAAD5//3/AAALAAwAAAD5//7/AAAMAAwAAAD5////AAALAAwAAAD5/wAAAAALAAwAAAD5/wEAAAALAAwAAAD5/wIAAAALAAwAAAD5/wMAAAALAAwAAAD5/wQAAAALAAwAAAD5/wUAAAAMAAwAAAD5/wYAAAALAAwAAAD6//j/AAAOAAwAAAD6//n/AAAOAAwAAAD6//r/AAALAAwAAAD6//v/AAAOAAwAAAD6//z/AAALAAwAAAD6//3/AAAPAAwAAAD6//7/AAAPAAwAAAD6////AAALAAwAAAD6/wAAAAAPAAwAAAD6/wEAAAAPAAwAAAD6/wIAAAAOAAwAAAD6/wMAAAALAAwAAAD6/wQAAAAMAAwAAAD6/wUAAAALAAwAAAD6/wYAAAAMAAwAAAD7//j/AAALAAwAAAD7//n/AAALAAwAAAD7//r/AAALAAwAAAD7//v/AAAPAAwAAAD7//z/AAALAAwAAAD7//3/AAALAAwAAAD7//7/AAALAAwAAAD7////AAALAAwAAAD7/wAAAAALAAwAAAD7/wEAAAALAAwAAAD7/wIAAAAMAAwAAAD7/wMAAAALAAwAAAD7/wQAAAALAAwAAAD7/wUAAAAMAAwAAAD7/wYAAAALAAwAAAD8//j/AAAPAAwAAAD8//n/AAALAAwAAAD8//r/AAALAAwAAAD8//v/AAALAAwAAAD8//z/AAALAAwAAAD8//3/AAALAAwAAAD8//7/AAALAAwAAAD8////AAAMAAwAAAD8/wAAAAAPAAwAAAD8/wEAAAAMAAwAAAD8/wIAAAALAAwAAAD8/wMAAAALAAwAAAD8/wQAAAALAAwAAAD8/wUAAAAPAAwAAAD8/wYAAAALAAwAAAD9//j/AAALAAwAAAD9//n/AAALAAwAAAD9//r/AAALAAwAAAD9//v/AAALAAwAAAD9//z/AAALAAwAAAD9//3/AAALAAwAAAD9//7/AAALAAwAAAD9////AAALAAwAAAD9/wAAAAALAAwAAAD9/wEAAAALAAwAAAD9/wIAAAALAAwAAAD9/wMAAAALAAwAAAD9/wQAAAAOAAwAAAD9/wUAAAALAAwAAAD9/wYAAAALAAwAAAD+//j/AAAPAAwAAAD+//n/AAALAAwAAAD+//r/AAANAAwAAAD+//v/AAAPAAwAAAD+//z/AAAOAAwAAAD+//3/AAAPAAwAAAD+//7/AAAMAAwAAAD+////AAANAAwAAAD+/wAAAAALAAwAAAD+/wEAAAALAAwAAAD+/wIAAAAOAAwAAAD+/wMAAAAMAAwAAAD+/wQAAAALAAwAAAD+/wUAAAAOAAwAAAD+/wYAAAALAAwAAAD///j/AAALAAwAAAD///n/AAALAAwAAAD///r/AAANAAwAAAD///v/AAAPAAwAAAD///z/AAALAAwAAAD///3/AAALAAwAAAD///7/AAALAAwAAAD/////AAALAAwAAAD//wAAAAALAAwAAAD//wEAAAAMAAwAAAD//wIAAAALAAwAAAD//wMAAAALAAwAAAD//wQAAAALAAwAAAD//wUAAAALAAwAAAD//wYAAAALAAwAAAAAAPj/AAALAAwAAAAAAPn/AAALAAwAAAAAAPr/AAALAAwAAAAAAPv/AAALAAwAAAAAAPz/AAALAAwAAAAAAP3/AAALAAwAAAAAAP7/AAAPAAwAAAAAAP//AAALAAwAAAAAAAAAAAAOAAwAAAAAAAEAAAALAAwAAAAAAAIAAAALAAwAAAAAAAMAAAALAAwAAAAAAAQAAAALAAwAAAAAAAUAAAALAAwAAAAAAAYAAAALAAwAAAABAPj/AAALAAwAAAABAPn/AAAMAAwAAAABAPr/AAALAAwAAAABAPv/AAAPAAwAAAABAPz/AAAOAAwAAAABAP3/AAALAAwAAAABAP7/AAANAAwAAAABAP//AAALAAwAAAABAAAAAAALAAwAAAABAAEAAAALAAwAAAABAAIAAAALAAwAAAABAAMAAAALAAwAAAABAAQAAAANAAwAAAABAAUAAAALAAwAAAABAAYAAAALAAwAAAACAPj/AAAMAAwAAAACAPn/AAALAAwAAAACAPr/AAALAAwAAAACAPv/AAALAAwAAAACAPz/AAALAAwAAAACAP3/AAALAAwAAAACAP7/AAALAAwAAAACAP//AAALAAwAAAACAAAAAAAMAAwAAAACAAEAAAALAAwAAAACAAIAAAALAAwAAAACAAMAAAANAAwAAAACAAQAAAALAAwAAAACAAUAAAALAAwAAAACAAYAAAALAAwAAAADAPj/AAALAAwAAAADAPn/AAALAAwAAAADAPr/AAALAAwAAAADAPv/AAALAAwAAAADAPz/AAALAAwAAAADAP3/AAAPAAwAAAADAP7/AAAOAAwAAAADAP//AAALAAwAAAADAAAAAAAMAAwAAAADAAEAAAALAAwAAAADAAIAAAALAAwAAAADAAMAAAALAAwAAAADAAQAAAALAAwAAAADAAUAAAALAAwAAAADAAYAAAALAAwAAAAEAPj/AAANAAwAAAAEAPn/AAALAAwAAAAEAPr/AAALAAwAAAAEAPv/AAAOAAwAAAAEAPz/AAALAAwAAAAEAP3/AAAMAAwAAAAEAP7/AAALAAwAAAAEAP//AAAPAAwAAAAEAAAAAAALAAwAAAAEAAEAAAALAAwAAAAEAAIAAAALAAwAAAAEAAMAAAALAAwAAAAEAAQAAAAOAAwAAAAEAAUAAAAMAAwAAAAEAAYAAAANAAwAAAAFAPj/AAALAAwAAAAFAPn/AAAMAAwAAAAFAPr/AAALAAwAAAAFAPv/AAAPAAwAAAAFAPz/AAALAAwAAAAFAP3/AAALAAwAAAAFAP7/AAALAAwAAAAFAP//AAALAAwAAAAFAAAAAAALAAwAAAAFAAEAAAAPAAwAAAAFAAIAAAALAAwAAAAFAAMAAAALAAwAAAAFAAQAAAAMAAwAAAAFAAUAAAALAAwAAAAFAAYAAAALAAwAAAAGAPj/AAALAAwAAAAGAPn/AAALAAwAAAAGAPr/AAAPAAwAAAAGAPv/AAALAAwAAAAGAPz/AAANAAwAAAAGAP3/AAANAAwAAAAGAP7/AAALAAwAAAAGAP//AAALAAwAAAAGAAAAAAAMAAwAAAAGAAEAAAAPAAwAAAAGAAIAAAALAAwAAAAGAAMAAAALAAwAAAAGAAQAAAAMAAwAAAAGAAUAAAALAAwAAAAGAAYAAAALAAwAAAAHAPj/AAALAAwAAAAHAPn/AAALAAwAAAAHAPr/AAAPAAwAAAAHAPv/AAAPAAwAAAAHAPz/AAALAAwAAAAHAP3/AAALAAwAAAAHAP7/AAAMAAwAAAAHAP//AAALAAwAAAAHAAAAAAALAAwAAAAHAAEAAAALAAwAAAAHAAIAAAAMAAwAAAAHAAMAAAAMAAwAAAAHAAQAAAALAAwAAAAHAAUAAAAMAAwAAAAHAAYAAAALAAwAAAAIAPj/AAAPAAwAAAAIAPn/AAALAAwAAAAIAPr/AAANAAwAAAAIAPv/AAALAAwAAAAIAPz/AAALAAwAAAAIAP3/AAAPAAwAAAAIAP7/AAALAAwAAAAIAP//AAALAAwAAAAIAAAAAAALAAwAAAAIAAEAAAAMAAwAAAAIAAIAAAAOAAwAAAAIAAMAAAALAAwAAAAIAAQAAAALAAwAAAAIAAUAAAALAAwAAAAIAAYAAAALAAwAAAAJAPj/AAAPAAwAAAAJAPn/AAANAAwAAAAJAPr/AAALAAwAAAAJAPv/AAALAAwAAAAJAPz/AAALAAwAAAAJAP3/AAAOAAwAAAAJAP7/AAAMAAwAAAAJAP//AAALAAwAAAAJAAAAAAAPAAwAAAAJAAEAAAAPAAwAAAAJAAIAAAAPAAwAAAAJAAMAAAALAAwAAAAJAAQAAAALAAwAAAAJAAUAAAALAAwAAAAJAAYAAAALAAwAAAAKAPj/AAALAAwAAAAKAPn/AAALAAwAAAAKAPr/AAANAAwAAAAKAPv/AAALAAwAAAAKAPz/AAALAAwAAAAKAP3/AAANAAwAAAAKAP7/AAAOAAwAAAAKAP//AAAPAAwAAAAKAAAAAAALAAwAAAAKAAEAAAALAAwAAAAKAAIAAAALAAwAAAAKAAMAAAALAAwAAAAKAAQAAAAMAAwAAAAKAAUAAAAMAAwAAAAKAAYAAAALAAwAAAALAPj/AAALAAwAAAALAPn/AAALAAwAAAALAPr/AAALAAwAAAALAPv/AAAMAAwAAAALAPz/AAANAAwAAAALAP3/AAANAAwAAAALAP7/AAALAAwAAAALAP//AAALAAwAAAALAAAAAAAMAAwAAAALAAEAAAANAAwAAAALAAIAAAAMAAwAAAALAAMAAAAMAAwAAAALAAQAAAALAAwAAAALAAUAAAAMAAwAAAALAAYAAAALAAwAAADw//P/AAALAAwAAADx//T/AAALAAwAAADy//X/AAALAAwAAADw//T/AAALAAwAAADw//X/AAANAAwAAADw//b/AAALAAwAAADw//f/AAALAAwAAADw//j/AAALAAwAAADw//n/AAAMAAwAAADw//r/AAALAAwAAADw//v/AAAOAAwAAADw//z/AAALAAwAAADw//3/AAALAAwAAADw//7/AAALAAwAAADw////AAALAAwAAADw/wAAAAAPAAwAAADw/wEAAAALAAwAAADw/wIAAAALAAwAAADw/wMAAAAMAAwAAADw/wQAAAALAAwAAADw/wUAAAAOAAwAAADw/wYAAAAOAAwAAADw/wcAAAALAAwAAADw/wgAAAALAAwAAADw/wkAAAALAAwAAADw/woAAAAMAAwAAADw/wsAAAANAAwAAADw/wwAAAAPAAwAAADx//P/AAAOAAwAAADx//X/AAALAAwAAADx//b/AAAMAAwAAADx//f/AAAMAAwAAADx//j/AAALAAwAAADx//n/AAALAAwAAADx//r/AAALAAwAAADx//v/AAALAAwAAADx//z/AAALAAwAAADx//3/AAALAAwAAADx//7/AAANAAwAAADx////AAAMAAwAAADx/wAAAAALAAwAAADx/wEAAAALAAwAAADx/wIAAAALAAwAAADx/wMAAAALAAwAAADx/wQAAAALAAwAAADx/wUAAAAMAAwAAADx/wYAAAALAAwAAADx/wcAAAALAAwAAADx/wgAAAALAAwAAADx/wkAAAALAAwAAADx/woAAAALAAwAAADx/wsAAAALAAwAAADx/wwAAAALAAwAAADy//P/AAALAAwAAADy//T/AAAMAAwAAADy//b/AAAOAAwAAADy//f/AAALAAwAAADy//j/AAALAAwAAADy//n/AAALAAwAAADy//r/AAALAAwAAADy//v/AAALAAwAAADy//z/AAALAAwAAADy//3/AAALAAwAAADy//7/AAALAAwAAADy////AAAPAAwAAADy/wAAAAAPAAwAAADy/wEAAAALAAwAAADy/wIAAAANAAwAAADy/wMAAAALAAwAAADy/wQAAAALAAwAAADy/wUAAAAMAAwAAADy/wYAAAALAAwAAADy/wcAAAALAAwAAADy/wgAAAALAAwAAADy/wkAAAALAAwAAADy/woAAAAMAAwAAADy/wsAAAALAAwAAADy/wwAAAALAAwAAADz//P/AAANAAwAAADz//T/AAAMAAwAAADz//X/AAAPAAwAAADz//b/AAALAAwAAADz//f/AAALAAwAAADz//j/AAALAAwAAADz//n/AAALAAwAAADz//r/AAANAAwAAADz//v/AAALAAwAAADz//z/AAALAAwAAADz//3/AAALAAwAAADz//7/AAAOAAwAAADz////AAALAAwAAADz/wAAAAALAAwAAADz/wEAAAAOAAwAAADz/wIAAAALAAwAAADz/wMAAAALAAwAAADz/wQAAAANAAwAAADz/wUAAAALAAwAAADz/wYAAAALAAwAAADz/wcAAAAPAAwAAADz/wgAAAALAAwAAADz/wkAAAALAAwAAADz/woAAAALAAwAAADz/wsAAAALAAwAAADz/wwAAAALAAwAAAD0//P/AAALAAwAAAD0//T/AAAOAAwAAAD0//X/AAALAAwAAAD0//b/AAALAAwAAAD0//f/AAALAAwAAAD0//j/AAALAAwAAAD0//n/AAAOAAwAAAD0//r/AAAMAAwAAAD0//v/AAAPAAwAAAD0//z/AAAPAAwAAAD0//3/AAALAAwAAAD0//7/AAALAAwAAAD0////AAAOAAwAAAD0/wAAAAALAAwAAAD0/wEAAAAMAAwAAAD0/wIAAAALAAwAAAD0/wMAAAAPAAwAAAD0/wQAAAAPAAwAAAD0/wUAAAALAAwAAAD0/wYAAAANAAwAAAD0/wcAAAALAAwAAAD0/wgAAAALAAwAAAD0/wkAAAAPAAwAAAD0/woAAAALAAwAAAD0/wsAAAALAAwAAAD0/wwAAAALAAwAAAD1//P/AAAMAAwAAAD1//T/AAAPAAwAAAD1//X/AAALAAwAAAD1//b/AAALAAwAAAD1//f/AAALAAwAAAD1/wcAAAALAAwAAAD1/wgAAAALAAwAAAD1/wkAAAAMAAwAAAD1/woAAAALAAwAAAD1/wsAAAALAAwAAAD1/wwAAAALAAwAAAD2//P/AAALAAwAAAD2//T/AAAOAAwAAAD2//X/AAALAAwAAAD2//b/AAAMAAwAAAD2//f/AAAMAAwAAAD2/wcAAAANAAwAAAD2/wgAAAALAAwAAAD2/wkAAAALAAwAAAD2/woAAAALAAwAAAD2/wsAAAAMAAwAAAD2/wwAAAANAAwAAAD3//P/AAAPAAwAAAD3//T/AAALAAwAAAD3//X/AAAPAAwAAAD3//b/AAAOAAwAAAD3//f/AAALAAwAAAD3/wcAAAANAAwAAAD3/wgAAAALAAwAAAD3/wkAAAALAAwAAAD3/woAAAALAAwAAAD3/wsAAAALAAwAAAD3/wwAAAALAAwAAAD4//P/AAALAAwAAAD4//T/AAALAAwAAAD4//X/AAAMAAwAAAD4//b/AAALAAwAAAD4//f/AAAPAAwAAAD4/wcAAAALAAwAAAD4/wgAAAALAAwAAAD4/wkAAAALAAwAAAD4/woAAAAMAAwAAAD4/wsAAAALAAwAAAD4/wwAAAALAAwAAAD5//P/AAALAAwAAAD5//T/AAANAAwAAAD5//X/AAALAAwAAAD5//b/AAALAAwAAAD5//f/AAALAAwAAAD5/wcAAAALAAwAAAD5/wgAAAALAAwAAAD5/wkAAAALAAwAAAD5/woAAAAPAAwAAAD5/wsAAAALAAwAAAD5/wwAAAALAAwAAAD6//P/AAALAAwAAAD6//T/AAALAAwAAAD6//X/AAALAAwAAAD6//b/AAALAAwAAAD6//f/AAAOAAwAAAD6/wcAAAAMAAwAAAD6/wgAAAALAAwAAAD6/wkAAAAOAAwAAAD6/woAAAALAAwAAAD6/wsAAAAMAAwAAAD6/wwAAAALAAwAAAD7//P/AAAOAAwAAAD7//T/AAALAAwAAAD7//X/AAALAAwAAAD7//b/AAAPAAwAAAD7//f/AAALAAwAAAD7/wcAAAALAAwAAAD7/wgAAAANAAwAAAD7/wkAAAAMAAwAAAD7/woAAAALAAwAAAD7/wsAAAAOAAwAAAD7/wwAAAALAAwAAAD8//P/AAALAAwAAAD8//T/AAALAAwAAAD8//X/AAALAAwAAAD8//b/AAALAAwAAAD8//f/AAALAAwAAAD8/wcAAAALAAwAAAD8/wgAAAALAAwAAAD8/wkAAAAOAAwAAAD8/woAAAALAAwAAAD8/wsAAAALAAwAAAD8/wwAAAALAAwAAAD9//P/AAALAAwAAAD9//T/AAALAAwAAAD9//X/AAAMAAwAAAD9//b/AAALAAwAAAD9//f/AAAOAAwAAAD9/wcAAAALAAwAAAD9/wgAAAALAAwAAAD9/wkAAAALAAwAAAD9/woAAAALAAwAAAD9/wsAAAALAAwAAAD9/wwAAAALAAwAAAD+//P/AAALAAwAAAD+//T/AAAPAAwAAAD+//X/AAANAAwAAAD+//b/AAALAAwAAAD+//f/AAALAAwAAAD+/wcAAAANAAwAAAD+/wgAAAALAAwAAAD+/wkAAAALAAwAAAD+/woAAAALAAwAAAD+/wsAAAALAAwAAAD+/wwAAAAOAAwAAAD///P/AAALAAwAAAD///T/AAALAAwAAAD///X/AAALAAwAAAD///b/AAAOAAwAAAD///f/AAAOAAwAAAD//wcAAAALAAwAAAD//wgAAAALAAwAAAD//wkAAAAOAAwAAAD//woAAAANAAwAAAD//wsAAAAOAAwAAAD//wwAAAALAAwAAAAAAPP/AAALAAwAAAAAAPT/AAAMAAwAAAAAAPX/AAAMAAwAAAAAAPb/AAALAAwAAAAAAPf/AAAMAAwAAAAAAAcAAAALAAwAAAAAAAgAAAANAAwAAAAAAAkAAAALAAwAAAAAAAoAAAALAAwAAAAAAAsAAAALAAwAAAAAAAwAAAAOAAwAAAABAPP/AAAOAAwAAAABAPT/AAAPAAwAAAABAPX/AAAOAAwAAAABAPb/AAALAAwAAAABAPf/AAALAAwAAAABAAcAAAAMAAwAAAABAAgAAAANAAwAAAABAAkAAAALAAwAAAABAAoAAAALAAwAAAABAAsAAAALAAwAAAABAAwAAAALAAwAAAACAPP/AAAPAAwAAAACAPT/AAALAAwAAAACAPX/AAALAAwAAAACAPb/AAALAAwAAAACAPf/AAALAAwAAAACAAcAAAAMAAwAAAACAAgAAAALAAwAAAACAAkAAAANAAwAAAACAAoAAAAMAAwAAAACAAsAAAALAAwAAAACAAwAAAALAAwAAAADAPP/AAANAAwAAAADAPT/AAAMAAwAAAADAPX/AAALAAwAAAADAPb/AAALAAwAAAADAPf/AAALAAwAAAADAAcAAAALAAwAAAADAAgAAAAOAAwAAAADAAkAAAAOAAwAAAADAAoAAAALAAwAAAADAAsAAAALAAwAAAADAAwAAAALAAwAAAAEAPP/AAALAAwAAAAEAPT/AAAOAAwAAAAEAPX/AAALAAwAAAAEAPb/AAALAAwAAAAEAPf/AAALAAwAAAAEAAcAAAALAAwAAAAEAAgAAAALAAwAAAAEAAkAAAALAAwAAAAEAAoAAAALAAwAAAAEAAsAAAALAAwAAAAEAAwAAAALAAwAAAAFAPP/AAALAAwAAAAFAPT/AAALAAwAAAAFAPX/AAALAAwAAAAFAPb/AAALAAwAAAAFAPf/AAALAAwAAAAFAAcAAAALAAwAAAAFAAgAAAALAAwAAAAFAAkAAAALAAwAAAAFAAoAAAANAAwAAAAFAAsAAAALAAwAAAAFAAwAAAAPAAwAAAAGAPP/AAAMAAwAAAAGAPT/AAAMAAwAAAAGAPX/AAALAAwAAAAGAPb/AAAPAAwAAAAGAPf/AAALAAwAAAAGAAcAAAANAAwAAAAGAAgAAAALAAwAAAAGAAkAAAAMAAwAAAAGAAoAAAALAAwAAAAGAAsAAAALAAwAAAAGAAwAAAAMAAwAAAAHAPP/AAALAAwAAAAHAPT/AAALAAwAAAAHAPX/AAALAAwAAAAHAPb/AAALAAwAAAAHAPf/AAANAAwAAAAHAAcAAAALAAwAAAAHAAgAAAALAAwAAAAHAAkAAAALAAwAAAAHAAoAAAAOAAwAAAAHAAsAAAALAAwAAAAHAAwAAAALAAwAAAAIAPP/AAALAAwAAAAIAPT/AAAOAAwAAAAIAPX/AAALAAwAAAAIAPb/AAAPAAwAAAAIAPf/AAAOAAwAAAAIAAcAAAALAAwAAAAIAAgAAAALAAwAAAAIAAkAAAALAAwAAAAIAAoAAAALAAwAAAAIAAsAAAAOAAwAAAAIAAwAAAALAAwAAAAJAPP/AAAPAAwAAAAJAPT/AAALAAwAAAAJAPX/AAAPAAwAAAAJAPb/AAALAAwAAAAJAPf/AAALAAwAAAAJAAcAAAALAAwAAAAJAAgAAAALAAwAAAAJAAkAAAALAAwAAAAJAAoAAAALAAwAAAAJAAsAAAALAAwAAAAJAAwAAAALAAwAAAAKAPP/AAALAAwAAAAKAPT/AAALAAwAAAAKAPX/AAALAAwAAAAKAPb/AAALAAwAAAAKAPf/AAALAAwAAAAKAAcAAAANAAwAAAAKAAgAAAAOAAwAAAAKAAkAAAALAAwAAAAKAAoAAAALAAwAAAAKAAsAAAALAAwAAAAKAAwAAAALAAwAAAALAPP/AAAMAAwAAAALAPT/AAAMAAwAAAALAPX/AAALAAwAAAALAPb/AAAMAAwAAAALAPf/AAALAAwAAAALAAcAAAALAAwAAAALAAgAAAANAAwAAAALAAkAAAAMAAwAAAALAAoAAAALAAwAAAALAAsAAAALAAwAAAALAAwAAAALAAwAAAAMAPP/AAALAAwAAAAMAPT/AAALAAwAAAAMAPX/AAALAAwAAAAMAPb/AAALAAwAAAAMAPf/AAALAAwAAAAMAPj/AAALAAwAAAAMAPn/AAAOAAwAAAAMAPr/AAALAAwAAAAMAPv/AAALAAwAAAAMAPz/AAALAAwAAAAMAP3/AAAMAAwAAAAMAP7/AAAOAAwAAAAMAP//AAALAAwAAAAMAAAAAAALAAwAAAAMAAEAAAALAAwAAAAMAAIAAAALAAwAAAAMAAMAAAALAAwAAAAMAAQAAAALAAwAAAAMAAUAAAALAAwAAAAMAAYAAAAMAAwAAAAMAAcAAAALAAwAAAAMAAgAAAALAAwAAAAMAAkAAAALAAwAAAAMAAoAAAALAAwAAAAMAAsAAAALAAwAAAAMAAwAAAALAAwAAAANAPP/AAALAAwAAAANAPT/AAANAAwAAAANAPX/AAAPAAwAAAANAPb/AAALAAwAAAANAPf/AAAPAAwAAAANAPj/AAALAAwAAAANAPn/AAALAAwAAAANAPr/AAAOAAwAAAANAPv/AAALAAwAAAANAPz/AAALAAwAAAANAP3/AAAPAAwAAAANAP7/AAANAAwAAAANAP//AAALAAwAAAANAAAAAAAOAAwAAAANAAEAAAALAAwAAAANAAIAAAALAAwAAAANAAMAAAALAAwAAAANAAQAAAAMAAwAAAANAAUAAAALAAwAAAANAAYAAAALAAwAAAANAAcAAAALAAwAAAANAAgAAAALAAwAAAANAAkAAAALAAwAAAANAAoAAAANAAwAAAANAAsAAAALAAwAAAANAAwAAAAMAAwAAAAOAPP/AAAOAAwAAAAOAPT/AAAMAAwAAAAOAPX/AAALAAwAAAAOAPb/AAALAAwAAAAOAPf/AAAMAAwAAAAOAPj/AAALAAwAAAAOAPn/AAALAAwAAAAOAPr/AAANAAwAAAAOAPv/AAAPAAwAAAAOAPz/AAANAAwAAAAOAP3/AAALAAwAAAAOAP7/AAALAAwAAAAOAP//AAALAAwAAAAOAAAAAAALAAwAAAAOAAEAAAALAAwAAAAOAAIAAAALAAwAAAAOAAMAAAALAAwAAAAOAAQAAAALAAwAAAAOAAUAAAALAAwAAAAOAAYAAAALAAwAAAAOAAcAAAALAAwAAAAOAAgAAAAMAAwAAAAOAAkAAAANAAwAAAAOAAoAAAAOAAwAAAAOAAsAAAALAAwAAAAOAAwAAAALAAwAAAAPAPP/AAALAAwAAAAPAPT/AAAMAAwAAAAPAPX/AAALAAwAAAAPAPb/AAAOAAwAAAAPAPf/AAALAAwAAAAPAPj/AAALAAwAAAAPAPn/AAAOAAwAAAAPAPr/AAANAAwAAAAPAPv/AAALAAwAAAAPAPz/AAAMAAwAAAAPAP3/AAAMAAwAAAAPAP7/AAALAAwAAAAPAP//AAALAAwAAAAPAAAAAAALAAwAAAAPAAEAAAANAAwAAAAPAAIAAAALAAwAAAAPAAMAAAALAAwAAAAPAAQAAAALAAwAAAAPAAUAAAAMAAwAAAAPAAYAAAALAAwAAAAPAAcAAAALAAwAAAAPAAgAAAALAAwAAAAPAAkAAAALAAwAAAAPAAoAAAANAAwAAAAPAAsAAAANAAwAAAAPAAwAAAALAAwAAAAQAPP/AAAMAAwAAAAQAPT/AAALAAwAAAAQAPX/AAAOAAwAAAAQAPb/AAAPAAwAAAAQAPf/AAAPAAwAAAAQAPj/AAALAAwAAAAQAPn/AAALAAwAAAAQAPr/AAAOAAwAAAAQAPv/AAALAAwAAAAQAPz/AAALAAwAAAAQAP3/AAAPAAwAAAAQAP7/AAALAAwAAAAQAP//AAALAAwAAAAQAAAAAAALAAwAAAAQAAEAAAALAAwAAAAQAAIAAAALAAwAAAAQAAMAAAALAAwAAAAQAAQAAAAPAAwAAAAQAAUAAAAOAAwAAAAQAAYAAAANAAwAAAAQAAcAAAAMAAwAAAAQAAgAAAAPAAwAAAAQAAkAAAAMAAwAAAAQAAoAAAALAAwAAAAQAAsAAAALAAwAAAAQAAwAAAALAAwAAAARAPP/AAALAAwAAAARAPT/AAALAAwAAAARAPX/AAALAAwAAAARAPb/AAALAAwAAAARAPf/AAANAAwAAAARAPj/AAALAAwAAAARAPn/AAALAAwAAAARAPr/AAALAAwAAAARAPv/AAALAAwAAAARAPz/AAALAAwAAAARAP3/AAAPAAwAAAARAP7/AAALAAwAAAARAP//AAALAAwAAAARAAAAAAALAAwAAAARAAEAAAALAAwAAAARAAIAAAAMAAwAAAARAAMAAAAOAAwAAAARAAQAAAALAAwAAAARAAUAAAALAAwAAAARAAYAAAAMAAwAAAARAAcAAAALAAwAAAARAAgAAAALAAwAAAARAAkAAAAMAAwAAAARAAoAAAALAAwAAAARAAsAAAAOAAwAAAARAAwAAAALAAwAAAASAPP/AAALAAwAAAASAPT/AAALAAwAAAASAPX/AAAOAAwAAAASAPb/AAALAAwAAAASAPf/AAALAAwAAAASAPj/AAALAAwAAAASAPn/AAALAAwAAAASAPr/AAALAAwAAAASAPv/AAALAAwAAAASAPz/AAALAAwAAAASAP3/AAAMAAwAAAASAP7/AAALAAwAAAASAP//AAAPAAwAAAASAAAAAAALAAwAAAASAAEAAAAOAAwAAAASAAIAAAALAAwAAAASAAMAAAAMAAwAAAASAAQAAAALAAwAAAASAAUAAAANAAwAAAASAAYAAAALAAwAAAASAAcAAAALAAwAAAASAAgAAAALAAwAAAASAAkAAAALAAwAAAASAAoAAAAOAAwAAAASAAsAAAAMAAwAAAASAAwAAAALAAwAAAA=")
+tile_set = SubResource("TileSet_riyt4")
+
+[node name="FloorLayer" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAADAAMAAAANAAkAAAADAAIAAAANAAcAAAADAAAAAAAMAAkAAAADAP//AAAMAAgAAAADAP7/AAATAAkAAAADAP3/AAAOAAcAAAACAAMAAAALAAkAAAACAAIAAAARAAcAAAACAAAAAAAMAAkAAAACAP//AAARAAkAAAACAP7/AAALAAcAAAACAPz/AAANAAoAAAABAAIAAAALAAoAAAABAAAAAAALAAkAAAABAP//AAALAAcAAAABAP3/AAANAAkAAAABAPz/AAAQAAcAAAAAAAMAAAANAAcAAAAAAP7/AAAOAAkAAAAAAP3/AAATAAgAAAAAAPz/AAAQAAkAAAD//wMAAAAQAAkAAAD//wIAAAASAAkAAAD//wEAAAAOAAcAAAD///3/AAALAAkAAAD///z/AAALAAgAAAD+/wMAAAARAAsAAAD+/wIAAAALAAcAAAD+////AAAOAAkAAAD+//7/AAASAAcAAAD9/wMAAAALAAoAAAD9/wEAAAANAAkAAAD9/wAAAAANAAcAAAD9//7/AAAQAAoAAAD9//3/AAANAAgAAAD9//z/AAANAAcAAAD8/wIAAAAOAAkAAAD8/wEAAAAPAAgAAAD8/wAAAAARAAcAAAD8//7/AAALAAkAAAD8//3/AAALAAgAAAD8//z/AAALAAcAAAAOAAEAAAANAAkAAAAOAAAAAAAQAAgAAAAOAP//AAAQAAkAAAAOAP7/AAANAAcAAAANAAEAAAAMAAkAAAANAAAAAAAMAAgAAAANAP//AAARAAkAAAANAP7/AAALAAcAAAAMAAEAAAAMAAkAAAAMAAAAAAARAAkAAAAMAP//AAALAAcAAAALAAEAAAARAAoAAAALAAAAAAALAAcAAAALAP7/AAANAAoAAAAKAAEAAAAMAAoAAAAKAP//AAANAAkAAAAKAP7/AAAQAAcAAAAJAAEAAAALAAoAAAAJAP//AAAMAAkAAAAJAP7/AAAQAAkAAAAIAAAAAAANAAkAAAAIAP//AAAQAAgAAAAIAP7/AAAMAAgAAAAHAAEAAAANAAkAAAAHAAAAAAAQAAgAAAAHAP//AAAMAAgAAAAHAP7/AAAMAAgAAAAGAAEAAAAMAAkAAAAGAAAAAAAMAAgAAAAGAP//AAAMAAgAAAAGAP7/AAARAAkAAAAFAAEAAAAMAAkAAAAFAAAAAAAMAAgAAAAFAP//AAAMAAgAAAAFAP7/AAAMAAcAAAAEAAEAAAALAAkAAAAEAAAAAAARAAgAAAAEAP//AAAMAAgAAAAEAP7/AAAMAAcAAAATAAAAAAANAAkAAAATAP//AAANAAcAAAASAAAAAAAMAAkAAAASAP//AAAMAAcAAAARAAAAAAAMAAkAAAARAP//AAAMAAcAAAAQAAAAAAAMAAkAAAAQAP//AAAMAAcAAAAPAAAAAAAMAAkAAAAPAP//AAAMAAcAAAD7/wAAAAAMAAoAAAD6/wAAAAAQAAoAAAD6////AAANAAcAAAD5/wAAAAAMAAkAAAD5////AAAMAAcAAAD4/wAAAAALAAkAAAD4////AAARAAcAAAD3////AAALAAoAAAD2/wAAAAANAAoAAAD1/wAAAAAQAAoAAAD1////AAANAAcAAAD0/wAAAAAMAAkAAAD0////AAAMAAcAAADz/wAAAAAMAAkAAADz////AAAMAAcAAADy/wAAAAAMAAkAAADx/wAAAAAMAAkAAADw/wAAAAARAAoAAADv/wAAAAALAAoAAAD//wgAAAAMAAcAAAD//wYAAAANAAkAAAD//wUAAAAQAAgAAAD//wQAAAAMAAgAAAD+/wgAAAALAAcAAAD+/wYAAAALAAkAAAD+/wUAAAALAAgAAAD+/wQAAAALAAgAAAAAAAsAAAANAAgAAAAAAAoAAAANAAgAAAAAAAkAAAANAAgAAAAAAAgAAAASAAkAAAAAAAcAAAAOAAcAAAD//wsAAAAMAAgAAAD//woAAAAMAAgAAAD//wkAAAAMAAgAAAAAAAwAAAANAAkAAAD//wwAAAAMAAkAAAD///v/AAALAAgAAAD///r/AAAPAAkAAAD///n/AAAOAAgAAAD///j/AAAOAAcAAAAAAPv/AAANAAgAAAAAAPr/AAANAAcAAAAAAPX/AAAOAAkAAAAAAPT/AAAOAAgAAAAAAPP/AAASAAcAAAD///b/AAAOAAoAAAD///P/AAALAAoAAADw////AAALAAcAAADx////AAAMAAcAAADy////AAAMAAcAAAAAAAUAAAANAAkAAAAAAAQAAAANAAgAAAD+/wwAAAALAAkAAAD+/wsAAAALAAgAAAD+/woAAAALAAgAAAD+/wkAAAALAAgAAAAFAPn/AAALAAcAAAAGAPn/AAAMAAcAAAAHAPr/AAAMAAgAAAAIAPr/AAAMAAgAAAAJAPv/AAANAAkAAAAFAPr/AAALAAgAAAAFAPv/AAALAAkAAAAGAPr/AAAMAAgAAAAGAPv/AAARAAgAAAAHAPv/AAAQAAgAAAAIAPn/AAAMAAcAAAAIAPv/AAAMAAkAAAAJAPn/AAANAAcAAAAJAPr/AAANAAgAAAAHAPj/AAAOAAcAAAAGAP3/AAALAAgAAAAHAPz/AAANAAgAAAAGAPz/AAALAAgAAAAHAPn/AAATAAkAAAAIAP3/AAAMAAcAAAAJAP3/AAANAAcAAAAHAP3/AAAQAAkAAAA=")
+tile_set = SubResource("TileSet_riyt4")
+
+[node name="PuzzleButton" parent="." instance=ExtResource("7_gvha3")]
+position = Vector2(138, -77)
+
+[node name="SingleUseButton" parent="." instance=ExtResource("3_6diwk")]
+position = Vector2(49, -29)
+is_single_use = true
+
+[node name="GraniteBlock" parent="." instance=ExtResource("6_qynfy")]
+position = Vector2(1, -44)
+
+[node name="IceBlock" parent="." instance=ExtResource("5_dogje")]
+position = Vector2(96, -23)
+
+[node name="ObstacleLayer" type="TileMapLayer" parent="."]
+y_sort_enabled = true
+tile_map_data = PackedByteArray("AAD6//7/AAAAAAIAAAD3//7/AAAAAAIAAAD0//7/AAAAAAIAAADx//7/AAAAAAIAAADx//z/AAAAAAIAAAD0//v/AAAAAAIAAAD3//v/AAAAAAIAAAD5//z/AAAAAAIAAAD7//r/AAAAAAIAAAD8//j/AAAAAAIAAAD4//j/AAAAAAIAAAD1//f/AAAAAAIAAAD0//j/AAAAAAIAAADy//n/AAAAAAIAAAD6//b/AAAAAAIAAAD8//X/AAAAAAIAAADy//X/AAAAAAIAAADx//f/AAAAAAIAAADx/wIAAAAAAAIAAAD1/wMAAAAAAAIAAAD4/wQAAAAAAAIAAAD6/wIAAAAAAAIAAAD8/wUAAAAAAAIAAAD8/wcAAAAAAAIAAAD8/wkAAAAAAAIAAAD8/wsAAAAAAAIAAAD3/wcAAAAAAAIAAADz/wcAAAAAAAIAAADz/wkAAAAAAAIAAAD3/wkAAAAAAAIAAADz/wwAAAAAAAIAAAD3/wwAAAAAAAIAAAAEAPT/AAAAAAIAAAAHAPT/AAAAAAIAAAAKAPT/AAAAAAIAAAANAPT/AAAAAAIAAAAQAPT/AAAAAAIAAAARAPT/AAAAAAIAAAASAPb/AAAAAAIAAAASAPj/AAAAAAIAAAASAPr/AAAAAAIAAAASAP3/AAAAAAIAAAADAAYAAAAAAAIAAAADAAUAAAAAAAIAAAAFAAQAAAAAAAIAAAAIAAMAAAAAAAIAAAALAAUAAAAAAAIAAAAMAAUAAAAAAAIAAAANAAUAAAAAAAIAAAANAAYAAAAAAAIAAAAOAAYAAAAAAAIAAAAPAAMAAAAAAAIAAAAQAAMAAAAAAAIAAAARAAQAAAAAAAIAAAADAAgAAAAAAAIAAAADAAkAAAAAAAIAAAAEAAkAAAAAAAIAAAAEAAoAAAAAAAIAAAAFAAoAAAAAAAIAAAAJAAwAAAAAAAIAAAAJAAsAAAAAAAIAAAAKAAsAAAAAAAIAAAAKAAoAAAAAAAIAAAAMAAgAAAAAAAIAAAAPAAoAAAAAAAIAAAAPAAsAAAAAAAIAAAAQAAwAAAAAAAIAAAAGAPb/AAAAAAIAAAAJAPb/AAAAAAIAAAAHAPj/AgAAAAcAAAAJAPf/AAACAAAAAAAJAPj/AAACAAAAAAAJAPn/AAACAAAAAAAKAPr/AAACAAAAAAAKAPv/AAACAAAAAAAFAPf/AAACAAAAAAAFAPj/AAACAAAAAAAFAPn/AAACAAAAAAAEAPr/AAACAAAAAAAEAPv/AAACAAAAAAD1//T/AAAAAAIAAAD5//T/AAAAAAIAAADw/w0AAAASAAkAAADx/w0AAAASAAkAAADy/w0AAAASAAkAAADz/w0AAAASAAkAAAD0/w0AAAASAAkAAAD1/w0AAAASAAkAAAD2/w0AAAASAAkAAAD3/w0AAAASAAkAAAD4/w0AAAASAAkAAAD5/w0AAAASAAkAAAD6/w0AAAASAAkAAAD7/w0AAAASAAkAAAD8/w0AAAASAAkAAAD9/w0AAAASAAkAAAD+/w0AAAASAAkAAAD//w0AAAASAAkAAAAAAA0AAAASAAkAAAABAA0AAAASAAkAAAACAA0AAAASAAkAAAADAA0AAAASAAkAAAAEAA0AAAASAAkAAAAFAA0AAAASAAkAAAAGAA0AAAASAAkAAAAHAA0AAAASAAkAAAAIAA0AAAASAAkAAAAJAA0AAAASAAkAAAAKAA0AAAASAAkAAAALAA0AAAASAAkAAAAMAA0AAAASAAkAAAANAA0AAAASAAkAAAAOAA0AAAASAAkAAAAPAA0AAAASAAkAAAAQAA0AAAASAAkAAAARAA0AAAASAAkAAAASAA0AAAASAAkAAAATAA0AAAASAAkAAAATAPT/AAASAAkAAAATAPX/AAASAAkAAAATAPb/AAASAAkAAAATAPf/AAASAAkAAAATAAIAAAASAAkAAAATAAMAAAASAAkAAAATAAEAAAASAAkAAAATAAAAAAASAAkAAAATAP//AAASAAkAAAATAP7/AAASAAkAAAATAP3/AAASAAkAAAATAPz/AAASAAkAAAATAPv/AAASAAkAAAATAPr/AAASAAkAAAATAPn/AAASAAkAAAATAPj/AAASAAkAAAATAPP/AAASAAkAAAATAPL/AAASAAkAAAASAPL/AAASAAkAAAARAPL/AAASAAkAAAAQAPL/AAASAAkAAAAPAPL/AAASAAkAAAAOAPL/AAASAAkAAAANAPL/AAASAAkAAAAMAPL/AAASAAkAAAALAPL/AAASAAkAAAAKAPL/AAASAAkAAAAJAPL/AAASAAkAAAAIAPL/AAASAAkAAAAHAPL/AAASAAkAAAAGAPL/AAASAAkAAAAFAPL/AAASAAkAAAAEAPL/AAASAAkAAAADAPL/AAASAAkAAAACAPL/AAASAAkAAAABAPL/AAASAAkAAAAAAPL/AAASAAkAAAD///L/AAASAAkAAAD+//L/AAASAAkAAAD9//L/AAASAAkAAAD8//L/AAASAAkAAAD7//L/AAASAAkAAAD6//L/AAASAAkAAAD5//L/AAASAAkAAAD4//L/AAASAAkAAAD3//L/AAASAAkAAAD2//L/AAASAAkAAAD1//L/AAASAAkAAAD0//L/AAASAAkAAADz//L/AAASAAkAAADy//L/AAASAAkAAADx//L/AAASAAkAAADw//L/AAASAAkAAADv//L/AAASAAkAAADv//P/AAASAAkAAADv//T/AAASAAkAAADv//X/AAASAAkAAADv//b/AAASAAkAAADv//f/AAASAAkAAADv//j/AAASAAkAAADv//n/AAASAAkAAADv//r/AAASAAkAAADv//v/AAASAAkAAADv//z/AAASAAkAAADv//3/AAASAAkAAADv//7/AAASAAkAAADv////AAASAAkAAADv/wAAAAASAAkAAADv/wEAAAASAAkAAADv/wIAAAASAAkAAADv/wMAAAASAAkAAADv/wQAAAASAAkAAADv/wUAAAASAAkAAADv/wYAAAASAAkAAADv/wcAAAASAAkAAADv/wgAAAASAAkAAADv/wkAAAASAAkAAADv/woAAAASAAkAAADv/wsAAAASAAkAAADv/wwAAAASAAkAAADv/w0AAAASAAkAAAATAAQAAAASAAkAAAATAAUAAAASAAkAAAATAAYAAAASAAkAAAATAAcAAAASAAkAAAATAAgAAAASAAkAAAATAAkAAAASAAkAAAATAAoAAAASAAkAAAATAAsAAAASAAkAAAATAAwAAAASAAkAAAA=")
+tile_set = SubResource("TileSet_373ky")
+
+[node name="AT_Player" parent="ObstacleLayer" instance=ExtResource("1_ecmbe")]
+push_strength = 100.0
+
+[node name="Camera2D2" type="Camera2D" parent="ObstacleLayer/AT_Player"]
+zoom = Vector2(5, 5)
+limit_left = -256
+limit_top = -208
+limit_right = 304
+limit_bottom = 208
+
+[node name="SceneEntrace" parent="." instance=ExtResource("5_373ky")]
+position = Vector2(120, -128)
+player_spawn_position = Vector2(0, -50)
+
+[node name="LockedDoor" parent="." instance=ExtResource("4_2nfq3")]
+position = Vector2(120, -122)
+
+[node name="BlueNinja" parent="." instance=ExtResource("11_m2y3u")]
+position = Vector2(216, -43)
+dialogue_lines = Array[String](["Choose your starter...*AHEM*", "Water Ninjitsu is the best!"])
+
+[node name="GreenNinja" parent="." instance=ExtResource("11_m2y3u")]
+position = Vector2(192, -43)
+dialogue_lines = Array[String](["Why was there no green version when I was a kid..", "Earth Ninjitsu is the best!"])
+
+[node name="Sprite2D" parent="GreenNinja" index="1"]
+texture = SubResource("AtlasTexture_3tsu1")
+
+[node name="NPCIcon" parent="GreenNinja/CanvasLayer/DialogBoxTexture" index="0"]
+texture = ExtResource("13_4e63v")
+
+[node name="NameLabel" parent="GreenNinja/CanvasLayer/DialogBoxTexture" index="1"]
+text = "Green Ninja"
+
+[node name="DialogueLabel" parent="GreenNinja/CanvasLayer" index="1"]
+text = "Earth Ninjitsu is the best!"
+
+[node name="RedNinja" parent="." instance=ExtResource("11_m2y3u")]
+position = Vector2(168, -43)
+dialogue_lines = Array[String](["Simply the coolest.", "Fire Ninjitsu is the best!"])
+
+[node name="Sprite2D" parent="RedNinja" index="1"]
+texture = SubResource("AtlasTexture_h5gcm")
+
+[node name="NPCIcon" parent="RedNinja/CanvasLayer/DialogBoxTexture" index="0"]
+texture = ExtResource("15_o0lv1")
+
+[node name="NameLabel" parent="RedNinja/CanvasLayer/DialogBoxTexture" index="1"]
+text = "Red Ninja"
+
+[node name="DialogueLabel" parent="RedNinja/CanvasLayer" index="1"]
+text = "Fire Ninjistu is the best!"
+
+[node name="Switch" parent="." instance=ExtResource("16_4e63v")]
+position = Vector2(48, 25)
+
+[node name="TreasureChest" parent="." instance=ExtResource("17_mt58y")]
+position = Vector2(45, 0)
+chest_name = "abababab"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+process_mode = 3
+stream = ExtResource("18_o0lv1")
+volume_db = -10.0
+autoplay = true
+parameters/looping = true
+
+[node name="Slime" parent="." instance=ExtResource("19_3tsu1")]
+position = Vector2(122, 0)
+
+[connection signal="pressed" from="PuzzleButton" to="LockedDoor" method="_on_puzzle_button_pressed"]
+[connection signal="unpressed" from="PuzzleButton" to="LockedDoor" method="_on_puzzle_button_unpressed"]
+
+[editable path="GreenNinja"]
+[editable path="RedNinja"]

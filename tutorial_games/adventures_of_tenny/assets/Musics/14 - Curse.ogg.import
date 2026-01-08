@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cac3doxpkkwhl"
+path="res://.godot/imported/14 - Curse.ogg-e55dd61ffb204a53fa6f2fcba43be242.oggvorbisstr"
+
+[deps]
+
+source_file="res://tutorial_games/adventures_of_tenny/assets/Musics/14 - Curse.ogg"
+dest_files=["res://.godot/imported/14 - Curse.ogg-e55dd61ffb204a53fa6f2fcba43be242.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bsxqssua2polr"
+path="res://.godot/imported/20 - Good Time.ogg-fb54d75238c3e6355a8d3675822a2d0b.oggvorbisstr"
+
+[deps]
+
+source_file="res://tutorial_games/adventures_of_tenny/assets/Musics/20 - Good Time.ogg"
+dest_files=["res://.godot/imported/20 - Good Time.ogg-fb54d75238c3e6355a8d3675822a2d0b.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

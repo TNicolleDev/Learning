@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bry2wi6n3x1pt"
+path="res://.godot/imported/6 - Story.ogg-d50d12a7f6c439722653a2b3018f267e.oggvorbisstr"
+
+[deps]
+
+source_file="res://tutorial_games/adventures_of_tenny/assets/Musics/6 - Story.ogg"
+dest_files=["res://.godot/imported/6 - Story.ogg-d50d12a7f6c439722653a2b3018f267e.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,58 @@
+[gd_scene load_steps=9 format=3 uid="uid://bkfns8glpx5y4"]
+
+[ext_resource type="Script" uid="uid://8jxrha07r5li" path="res://tutorial_games/adventures_of_tenny/scripts/treasure_chests/treasure_chest.gd" id="1_bli6q"]
+[ext_resource type="Texture2D" uid="uid://d1jgq6ljhjawq" path="res://tutorial_games/adventures_of_tenny/assets/Items/Treasure/BigTreasureChest.png" id="1_fscj2"]
+[ext_resource type="Texture2D" uid="uid://bdvvl8nyhx6x8" path="res://tutorial_games/adventures_of_tenny/assets/Items/Treasure/GoldKey.png" id="3_ckg7p"]
+[ext_resource type="AudioStream" uid="uid://cel1xa1136l3y" path="res://tutorial_games/adventures_of_tenny/assets/Sounds/Game/Success3.wav" id="4_cjcpp"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bli6q"]
+atlas = ExtResource("1_fscj2")
+region = Rect2(0, 0, 16, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ckg7p"]
+atlas = ExtResource("1_fscj2")
+region = Rect2(16, 0, 16, 14)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cjcpp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bli6q")
+}],
+"loop": true,
+"name": &"closed",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ckg7p")
+}],
+"loop": true,
+"name": &"open",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3e3wm"]
+size = Vector2(16, 14)
+
+[node name="TreasureChest" type="StaticBody2D" groups=["interactable"]]
+script = ExtResource("1_bli6q")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_cjcpp")
+animation = &"closed"
+autoplay = "closed"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_3e3wm")
+
+[node name="Timer" type="Timer" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -12)
+texture = ExtResource("3_ckg7p")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("4_cjcpp")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

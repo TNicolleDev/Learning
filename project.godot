@@ -11,18 +11,20 @@ config_version=5
 [application]
 
 config/name="Learning"
-run/main_scene="uid://bu33kkxmogiml"
+run/main_scene="uid://mh15m5v1r1tj"
 config/features=PackedStringArray("4.4", "Forward Plus")
 config/icon="res://icon.svg"
 
 [autoload]
 
 Dice="*res://dnd_mechanics/autoloads/dice.tscn"
+SceneManager="*res://tutorial_games/adventures_of_tenny/autoloads/scene_manager.tscn"
+PlayerManager="*res://tutorial_games/adventures_of_tenny/autoloads/player_manager.gd"
 
 [display]
 
-window/size/viewport_width=420
-window/size/viewport_height=240
+window/size/viewport_width=1440
+window/size/viewport_height=720
 window/size/window_width_override=1440
 window/size/window_height_override=720
 window/stretch/mode="canvas_items"
@@ -31,10 +33,20 @@ window/stretch/mode="canvas_items"
 
 project/assembly_name="Learning"
 
+[file_customization]
+
+folder_colors={
+"res://tutorial_games/adventures_of_tenny/": "green"
+}
+
 [global_group]
 
 traps="traps that hurt the player"
 player="this is the player"
+walls="A wall tilemap layer"
+pushable="A pushable object"
+interactable=""
+enemies=""
 
 [input]
 
@@ -82,6 +94,11 @@ reset={
 "events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":82,"key_label":0,"unicode":114,"location":0,"echo":false,"script":null)
 ]
 }
+interact={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":32,"key_label":0,"unicode":32,"location":0,"echo":false,"script":null)
+]
+}
 
 [layer_names]
 
@@ -89,6 +106,7 @@ reset={
 2d_physics/layer_2="world"
 2d_physics/layer_3="deathzone"
 2d_physics/layer_4="traps"
+2d_physics/layer_5="enemies"
 
 [rendering]
 
