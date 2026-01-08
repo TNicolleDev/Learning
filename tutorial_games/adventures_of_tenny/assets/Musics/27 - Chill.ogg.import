@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dex3gyy6gw4f0"
+path="res://.godot/imported/27 - Chill.ogg-3f11eaad89689384968ac5f5fdb5fe77.oggvorbisstr"
+
+[deps]
+
+source_file="res://tutorial_games/adventures_of_tenny/assets/Musics/27 - Chill.ogg"
+dest_files=["res://.godot/imported/27 - Chill.ogg-3f11eaad89689384968ac5f5fdb5fe77.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3 uid="uid://c80ygtw7hbod"]
+
+[ext_resource type="Script" uid="uid://drahbunyjp1ho" path="res://tutorial_games/adventures_of_tenny/scripts/locked_door/locked_door.gd" id="1_3ujj4"]
+[ext_resource type="Texture2D" uid="uid://ccvlsewbupkyd" path="res://tutorial_games/adventures_of_tenny/assets/Backgrounds/Tilesets/TilesetReliefDetail.png" id="2_4a36o"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ree3r"]
+size = Vector2(16, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5vi03"]
+atlas = ExtResource("2_4a36o")
+region = Rect2(32, 0, 16, 14)
+
+[node name="LockedDoor" type="StaticBody2D"]
+script = ExtResource("1_3ujj4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_ree3r")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = SubResource("AtlasTexture_5vi03")

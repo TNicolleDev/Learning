@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b3n6od6r5raf1"
+path="res://.godot/imported/21 - Dungeon.ogg-e2344a2a3d808243ed64742e0c824f6c.oggvorbisstr"
+
+[deps]
+
+source_file="res://tutorial_games/adventures_of_tenny/assets/Musics/21 - Dungeon.ogg"
+dest_files=["res://.godot/imported/21 - Dungeon.ogg-e2344a2a3d808243ed64742e0c824f6c.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

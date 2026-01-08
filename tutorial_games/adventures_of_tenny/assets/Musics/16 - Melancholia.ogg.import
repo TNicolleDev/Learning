@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://7ay8c51uliif"
+path="res://.godot/imported/16 - Melancholia.ogg-16813202f446629e4e797e85946f23bc.oggvorbisstr"
+
+[deps]
+
+source_file="res://tutorial_games/adventures_of_tenny/assets/Musics/16 - Melancholia.ogg"
+dest_files=["res://.godot/imported/16 - Melancholia.ogg-16813202f446629e4e797e85946f23bc.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

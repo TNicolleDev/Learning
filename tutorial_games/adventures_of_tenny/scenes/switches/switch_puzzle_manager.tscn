@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://cucshq6unefer"]
+
+[ext_resource type="Script" uid="uid://cv44t1swtfc1u" path="res://tutorial_games/adventures_of_tenny/scripts/switches/switch_puzzle_manager.gd" id="1_00cxi"]
+
+[node name="SwitchPuzzleManager" type="Marker2D"]
+script = ExtResource("1_00cxi")
+target_score = 2

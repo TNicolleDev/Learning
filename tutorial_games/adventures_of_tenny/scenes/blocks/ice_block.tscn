@@ -1,0 +1,18 @@
+[gd_scene load_steps=5 format=3 uid="uid://cccfxb6br8wjx"]
+
+[ext_resource type="PackedScene" uid="uid://d12g4a2k8exb6" path="res://tutorial_games/adventures_of_tenny/scenes/blocks/granite_block.tscn" id="1_ol8ik"]
+[ext_resource type="Texture2D" uid="uid://2nfchh8ixjvj" path="res://tutorial_games/adventures_of_tenny/assets/Backgrounds/Tilesets/TilesetDungeon.png" id="2_qun6x"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_k0xtf"]
+bounce = 0.2
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ol8ik"]
+atlas = ExtResource("2_qun6x")
+region = Rect2(0, 32, 16, 16)
+
+[node name="IceBlock" instance=ExtResource("1_ol8ik")]
+physics_material_override = SubResource("PhysicsMaterial_k0xtf")
+linear_damp = 0.2
+
+[node name="Sprite2D" parent="." index="1"]
+texture = SubResource("AtlasTexture_ol8ik")

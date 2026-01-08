@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cwo53ftywv2hy"]
+
+[ext_resource type="Script" uid="uid://8iw5bi64qbnn" path="res://tutorial_games/adventures_of_tenny/autoloads/scene_manager.gd" id="1_wdnss"]
+
+[node name="SceneManager" type="Node"]
+script = ExtResource("1_wdnss")

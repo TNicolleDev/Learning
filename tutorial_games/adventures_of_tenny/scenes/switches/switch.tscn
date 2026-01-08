@@ -1,0 +1,50 @@
+[gd_scene load_steps=8 format=3 uid="uid://b5r5ji0gstpkw"]
+
+[ext_resource type="Texture2D" uid="uid://2nfchh8ixjvj" path="res://tutorial_games/adventures_of_tenny/assets/Backgrounds/Tilesets/TilesetDungeon.png" id="1_58v3k"]
+[ext_resource type="Script" uid="uid://ckia4keham77x" path="res://tutorial_games/adventures_of_tenny/scripts/switches/switch.gd" id="1_vp6s8"]
+[ext_resource type="AudioStream" uid="uid://c3viet55viosu" path="res://tutorial_games/adventures_of_tenny/assets/Sounds/Game/Alert2.wav" id="3_miqi3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vp6s8"]
+size = Vector2(14, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_if0hg"]
+atlas = ExtResource("1_58v3k")
+region = Rect2(80, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_miqi3"]
+atlas = ExtResource("1_58v3k")
+region = Rect2(48, 32, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wudu4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_if0hg")
+}],
+"loop": true,
+"name": &"activated",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_miqi3")
+}],
+"loop": true,
+"name": &"deactivated",
+"speed": 5.0
+}]
+
+[node name="Switch" type="StaticBody2D" groups=["interactable"]]
+script = ExtResource("1_vp6s8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 4)
+shape = SubResource("RectangleShape2D_vp6s8")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_wudu4")
+animation = &"deactivated"
+autoplay = "deactivated"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_miqi3")

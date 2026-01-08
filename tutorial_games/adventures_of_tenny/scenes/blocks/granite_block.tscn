@@ -1,0 +1,39 @@
+[gd_scene load_steps=7 format=3 uid="uid://d12g4a2k8exb6"]
+
+[ext_resource type="Script" uid="uid://cjuu02w7wk45b" path="res://tutorial_games/adventures_of_tenny/scripts/blocks/granite_block.gd" id="1_nipi2"]
+[ext_resource type="Texture2D" uid="uid://2nfchh8ixjvj" path="res://tutorial_games/adventures_of_tenny/assets/Backgrounds/Tilesets/TilesetDungeon.png" id="1_rqg8c"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_rqg8c"]
+bounce = 0.8
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ipdvg"]
+size = Vector2(14, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nipi2"]
+atlas = ExtResource("1_rqg8c")
+region = Rect2(128, 48, 16, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nipi2"]
+size = Vector2(15, 15)
+
+[node name="GraniteBlock" type="RigidBody2D" groups=["pushable"]]
+physics_material_override = SubResource("PhysicsMaterial_rqg8c")
+gravity_scale = 0.0
+lock_rotation = true
+contact_monitor = true
+max_contacts_reported = 5
+linear_damp = 5.0
+script = ExtResource("1_nipi2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_ipdvg")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = SubResource("AtlasTexture_nipi2")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("RectangleShape2D_nipi2")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
